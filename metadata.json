@@ -1,0 +1,8 @@
+{
+  "name": "Satark: Digital Arrest Scam Detector",
+  "description": "A real-time AI protector that detects 'Digital Arrest' scams during video calls using Gemini AI models.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
